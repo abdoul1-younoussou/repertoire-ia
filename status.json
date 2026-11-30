@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-23T16:58:39.919862+00:00",
+  "checked_at": "2026-11-30T17:57:29.142796+00:00",
   "frequency": "weekly",
   "total": 287,
   "counts": {
-    "ok": 251,
+    "ok": 250,
     "redirect": 15,
-    "broken": 21,
+    "broken": 22,
     "unknown": 0
   },
   "auto_updates": 0,
@@ -430,7 +430,7 @@
       "url": "https://console.mistral.ai/",
       "status": "redirect",
       "http_code": 200,
-      "final_url": "https://v2.auth.mistral.ai/login?flow=e067eb22-d78b-496f-8073-75a755195891&return_to=https%3A%2F%2Fconsole.mistral.ai%2F",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=6d104e84-6d21-4f6e-9707-a1be6a6bb4f9&return_to=https%3A%2F%2Fconsole.mistral.ai%2F",
       "message": "Redirection détectée",
       "auto_updated": false,
       "safe_update": false
@@ -2296,12 +2296,11 @@
     },
     {
       "url": "https://www.scenario.com/",
-      "status": "ok",
-      "http_code": 200,
+      "status": "broken",
+      "http_code": 429,
       "final_url": "https://www.scenario.com/",
-      "message": "Lien accessible",
-      "auto_updated": false,
-      "safe_update": false
+      "message": "HTTP 429",
+      "auto_updated": false
     },
     {
       "url": "https://www.youtube.com/results?search_query=Scenario+tutoriel+formation+prise+en+main+fran%C3%A7ais",
