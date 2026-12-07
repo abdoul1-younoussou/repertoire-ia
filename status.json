@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-11-30T17:57:29.142796+00:00",
+  "checked_at": "2026-12-07T18:00:35.559394+00:00",
   "frequency": "weekly",
   "total": 287,
   "counts": {
-    "ok": 250,
+    "ok": 249,
     "redirect": 15,
     "broken": 22,
-    "unknown": 0
+    "unknown": 1
   },
   "auto_updates": 0,
   "results": [
@@ -430,7 +430,7 @@
       "url": "https://console.mistral.ai/",
       "status": "redirect",
       "http_code": 200,
-      "final_url": "https://v2.auth.mistral.ai/login?flow=6d104e84-6d21-4f6e-9707-a1be6a6bb4f9&return_to=https%3A%2F%2Fconsole.mistral.ai%2F",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=94e4fdb9-1150-4a89-b13a-157eb707e0ea&return_to=https%3A%2F%2Fconsole.mistral.ai%2F",
       "message": "Redirection détectée",
       "auto_updated": false,
       "safe_update": false
@@ -2348,10 +2348,10 @@
     },
     {
       "url": "https://developers.openai.com/",
-      "status": "ok",
-      "http_code": 200,
-      "final_url": "https://developers.openai.com/",
-      "message": "Lien accessible",
+      "status": "unknown",
+      "http_code": null,
+      "final_url": null,
+      "message": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
       "auto_updated": false,
       "safe_update": false
     },
