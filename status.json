@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-07T18:00:35.559394+00:00",
+  "checked_at": "2026-12-15T00:01:56.502886+00:00",
   "frequency": "weekly",
   "total": 287,
   "counts": {
-    "ok": 249,
-    "redirect": 15,
-    "broken": 22,
-    "unknown": 1
+    "ok": 250,
+    "redirect": 14,
+    "broken": 23,
+    "unknown": 0
   },
   "auto_updates": 0,
   "results": [
@@ -430,7 +430,7 @@
       "url": "https://console.mistral.ai/",
       "status": "redirect",
       "http_code": 200,
-      "final_url": "https://v2.auth.mistral.ai/login?flow=94e4fdb9-1150-4a89-b13a-157eb707e0ea&return_to=https%3A%2F%2Fconsole.mistral.ai%2F",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=1c1595b6-2997-40c6-a3aa-d9bae4988618&return_to=https%3A%2F%2Fconsole.mistral.ai%2F",
       "message": "Redirection détectée",
       "auto_updated": false,
       "safe_update": false
@@ -1305,12 +1305,11 @@
     },
     {
       "url": "https://docs.n8n.io/courses/",
-      "status": "redirect",
-      "http_code": 200,
+      "status": "broken",
+      "http_code": 403,
       "final_url": "https://learn.n8n.io",
-      "message": "Redirection détectée",
-      "auto_updated": false,
-      "safe_update": false
+      "message": "HTTP 403",
+      "auto_updated": false
     },
     {
       "url": "https://botpress.com/",
@@ -2348,10 +2347,10 @@
     },
     {
       "url": "https://developers.openai.com/",
-      "status": "unknown",
-      "http_code": null,
-      "final_url": null,
-      "message": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "status": "ok",
+      "http_code": 200,
+      "final_url": "https://developers.openai.com/",
+      "message": "Lien accessible",
       "auto_updated": false,
       "safe_update": false
     },
